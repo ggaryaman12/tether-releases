@@ -3,12 +3,12 @@
     <channel>
         <title>tether</title>
         <item>
-            <title>0.21.5</title>
-            <pubDate>Wed, 09 Dec 2026 07:46:42 +0000</pubDate>
-            <sparkle:version>0.21.5</sparkle:version>
-            <sparkle:shortVersionString>0.21.5</sparkle:shortVersionString>
+            <title>0.21.6</title>
+            <pubDate>Wed, 09 Dec 2026 07:57:41 +0000</pubDate>
+            <sparkle:version>0.21.6</sparkle:version>
+            <sparkle:shortVersionString>0.21.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/latest/download/tether-macos.zip" length="43137895" type="application/octet-stream" sparkle:edSignature="A2fCo65abfFb66exZDzHOh6mqC4KjViq902lPBkOn0IdqgactrjZga9xaUzJAujLe+jzcoarqC5F6RLH520kCg=="/>
+            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/latest/download/tether-macos.zip" length="43138529" type="application/octet-stream" sparkle:edSignature="STX9fnwPE9IcAsFO40o6Ke8i0RAvvF8aFlZkjo4AT0kZrtv7vXrTB0Dze/pWdGMsCFFe+96DcGZf7AnwW29MDQ=="/>
         </item>
     </channel>
 </rss>
