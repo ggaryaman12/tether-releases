@@ -1,14 +1,23 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>tether</title>
+        <title>Hostpocket</title>
+        <!-- macOS (Sparkle). sparkle:os keeps Windows from ever taking the Mac zip. -->
         <item>
-            <title>0.24.4</title>
-            <pubDate>Thu, 17 Dec 2026 21:07:05 +0000</pubDate>
-            <sparkle:version>0.24.4</sparkle:version>
-            <sparkle:shortVersionString>0.24.4</sparkle:shortVersionString>
+            <title>0.24.5</title>
+            <pubDate>Fri, 18 Dec 2026 08:15:00 +0000</pubDate>
+            <sparkle:version>2405</sparkle:version>
+            <sparkle:shortVersionString>0.24.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/latest/download/tether-macos.zip" length="43530957" type="application/octet-stream" sparkle:edSignature="F7xC18+t3j/qiMgIiIby7fM3H/fwO2r/2BFjxxWDiaPOspVIkjlRMnwfwXL+x7bP24Z9XPXsg1K2+ztgJlqEDA=="/>
+            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.24.5/tether-macos.zip" sparkle:os="macos" length="43534945" type="application/octet-stream" sparkle:edSignature="fCkAlcHmlWl6AmDQubCwsYlnRrQD56g4iJ852ELsa3FLIiXIDzu/YIKM+wGDNYdRvhxuH46wJlrBs//4N+kdBA=="/>
+        </item>
+        <!-- Windows (WinSparkle): latest real Windows build. -->
+        <item>
+            <title>0.23.3</title>
+            <pubDate>Wed, 09 Dec 2026 10:35:00 +0000</pubDate>
+            <sparkle:version>0.23.3</sparkle:version>
+            <sparkle:shortVersionString>0.23.3</sparkle:shortVersionString>
+            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.23.3/tether-windows-setup.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL" length="22055994" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
