@@ -4,20 +4,20 @@
         <title>Hostpocket</title>
         <!-- macOS (Sparkle). sparkle:os keeps Windows from ever taking the Mac zip. -->
         <item>
-            <title>0.25.1</title>
-            <pubDate>Sat, 19 Dec 2026 06:11:31 +0000</pubDate>
-            <sparkle:version>2501</sparkle:version>
-            <sparkle:shortVersionString>0.25.1</sparkle:shortVersionString>
+            <title>0.25.2</title>
+            <pubDate>Sat, 19 Dec 2026 08:06:27 +0000</pubDate>
+            <sparkle:version>2502</sparkle:version>
+            <sparkle:shortVersionString>0.25.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.25.1/tether-macos.zip" sparkle:os="macos" sparkle:edSignature="IeZwcFxxEw+2Rg1T/wWQ2c2xwQWJ0k15rMiZp26DUQEX+NsYmiRW5+Z4yPAM2b0FHIOGnTkPF4csjHkDfDe2BQ==" length="41428010" type="application/octet-stream"/>
+            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.25.2/tether-macos.zip" sparkle:os="macos" sparkle:edSignature="WCP6UBt1QLc/vZWOKWJj2TY++B2tqWKT8+wJzBJxJiYL8c2GygC9p71FFO43pN2kUlbptyY8WG+p5UiNm5AwCQ==" length="41826715" type="application/octet-stream"/>
         </item>
         <!-- Windows (WinSparkle). -->
         <item>
-            <title>0.25.1</title>
-            <pubDate>Sat, 19 Dec 2026 06:11:31 +0000</pubDate>
-            <sparkle:version>0.25.1</sparkle:version>
-            <sparkle:shortVersionString>0.25.1</sparkle:shortVersionString>
-            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.25.1/tether-windows-setup.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL" length="21074367" type="application/octet-stream"/>
+            <title>0.25.2</title>
+            <pubDate>Sat, 19 Dec 2026 08:06:27 +0000</pubDate>
+            <sparkle:version>0.25.2</sparkle:version>
+            <sparkle:shortVersionString>0.25.2</sparkle:shortVersionString>
+            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.25.2/tether-windows-setup.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /NOCANCEL" length="21312187" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
