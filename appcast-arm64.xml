@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Hostpocket</title>
+        <item>
+            <title>0.26.0</title>
+            <pubDate>Sun, 20 Dec 2026 05:44:50 +0000</pubDate>
+            <sparkle:version>2600</sparkle:version>
+            <sparkle:shortVersionString>0.26.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.26.0/tether-macos-arm64.tar.xz" sparkle:os="macos" sparkle:edSignature="UE9hXffWfbKr5sSPaqLO4R61tT1L6jDS3u7nAtn79L4l5mfOQHnv7S/XX7UAsUd61+G3Z5nCZGlBY9S+r4LSBg==" length="14116552" type="application/octet-stream"/>
+        </item>
+    </channel>
+</rss>
