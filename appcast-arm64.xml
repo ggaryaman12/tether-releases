@@ -3,12 +3,12 @@
     <channel>
         <title>Hostpocket</title>
         <item>
-            <title>0.27.1</title>
-            <pubDate>Thu, 31 Dec 2026 11:59:29 +0000</pubDate>
-            <sparkle:version>2701</sparkle:version>
-            <sparkle:shortVersionString>0.27.1</sparkle:shortVersionString>
+            <title>0.27.2</title>
+            <pubDate>Fri, 01 Jan 2027 19:51:04 +0000</pubDate>
+            <sparkle:version>2702</sparkle:version>
+            <sparkle:shortVersionString>0.27.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.27.1/tether-macos-arm64.tar.xz" sparkle:os="macos" sparkle:edSignature="wg8uGCbMHjyghs5yiBWBvo6PgHvnJv9mOks4CRMJ25l2ALO+GbVW0tRKVUy+MXVlWudHoftqACsmQVYQKZTiAA==" length="14280648" type="application/octet-stream"/>
+            <enclosure url="https://github.com/ggaryaman12/tether-releases/releases/download/v0.27.2/tether-macos-arm64.tar.xz" sparkle:os="macos" sparkle:edSignature="2ADGRXfGMaGMqKTh/xAfqkgbh1UHdKNjDmle/oRdETa3Q2wUJ+lqxS4TTb64ImmTk5Fc1Ai1dRGAFoRLTVPZBg==" length="14282828" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
